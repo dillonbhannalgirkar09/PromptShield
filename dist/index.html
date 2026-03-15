@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptShield</title>
+  <style>
+    body {
+      width: 320px;
+      padding: 16px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      margin: 0;
+      color: #e5e7eb;
+      background-color: #0f172a;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .logo-icon {
+      font-size: 24px;
+    }
+    .title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #38bdf8;
+      margin: 0;
+    }
+    .status-card {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+      backdrop-filter: blur(8px);
+    }
+    .status-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #38bdf8;
+      margin-bottom: 4px;
+    }
+    .status-desc {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .stat-item {
+      background: #1e293b;
+      padding: 12px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #334155;
+    }
+    .stat-value {
+      display: block;
+      font-size: 20px;
+      font-weight: 700;
+      color: #f1f5f9;
+    }
+    .stat-label {
+      font-size: 10px;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 11px;
+      color: #475569;
+      text-align: center;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index.html-CPVQ1WIR.js"></script>
+</head>
+<body>
+  <div class="header">
+    <span class="logo-icon">🛡️</span>
+    <h1 class="title">PromptShield</h1>
+  </div>
+
+  <div class="status-card">
+    <div class="status-title">Protection Active</div>
+    <div class="status-desc">Scanning prompts in real-time.</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-item">
+      <span class="stat-value" id="scanned-count">0</span>
+      <span class="stat-label">Scanned</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-value" id="blocked-count">0</span>
+      <span class="stat-label">Blocked</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    Privacy Secured Locally • v1.0.0
+  </div>
+
+</body>
+</html>

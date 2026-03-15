@@ -1,0 +1,39 @@
+{
+  "../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-CtfRV7K-.js",
+    "name": "crx-manifest.js",
+    "src": "../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_index.ts-loader-BV-sXNoG.js": {
+    "file": "assets/index.ts-loader-BV-sXNoG.js",
+    "src": "_index.ts-loader-BV-sXNoG.js"
+  },
+  "index.html": {
+    "file": "assets/index.html-CPVQ1WIR.js",
+    "name": "index.html",
+    "src": "index.html",
+    "isEntry": true
+  },
+  "src/background.ts": {
+    "file": "assets/background.ts-cwM9Pc-8.js",
+    "name": "background.ts",
+    "src": "src/background.ts",
+    "isEntry": true
+  },
+  "src/content/index.ts": {
+    "file": "assets/index.ts-CLChD2OV.js",
+    "name": "index.ts",
+    "src": "src/content/index.ts",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/ui/modal.ts"
+    ]
+  },
+  "src/ui/modal.ts": {
+    "file": "assets/modal-r8pr6-i-.js",
+    "name": "modal",
+    "src": "src/ui/modal.ts",
+    "isDynamicEntry": true
+  }
+}

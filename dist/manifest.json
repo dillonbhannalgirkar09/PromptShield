@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "PromptShield",
+  "version": "1.0.0",
+  "description": "Protect your prompts from sensitive data leaks.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/index.ts-loader-BV-sXNoG.js"
+      ],
+      "matches": [
+        "*://*.openai.com/*",
+        "*://*.chatgpt.com/*",
+        "*://*.claude.ai/*",
+        "*://*.google.com/*",
+        "*://*.perplexity.ai/*"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "src/assets/*"
+      ],
+      "use_dynamic_url": false
+    },
+    {
+      "matches": [
+        "*://*.chatgpt.com/*",
+        "*://*.claude.ai/*",
+        "*://*.google.com/*",
+        "*://*.openai.com/*",
+        "*://*.perplexity.ai/*"
+      ],
+      "resources": [
+        "assets/modal-r8pr6-i-.js",
+        "assets/index.ts-CLChD2OV.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}
